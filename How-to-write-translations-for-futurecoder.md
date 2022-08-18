@@ -1,5 +1,5 @@
 A great and relatively straightforward way to contribute to futurecoder is to add translations from English to other languages.
-For example, there is a fully translated [Latin American Spanish version of futurecoder](https://es-latam.futurecoder.io/).
+For example, there is a fully translated [French version of futurecoder](https://fr.futurecoder.io/).
 Translations to other languages are in progress, and new ones can be added.
 
 Translation don't require deep knowledge of programming, in fact you don't even have to touch the codebase!
