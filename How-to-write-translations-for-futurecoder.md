@@ -4,7 +4,7 @@ Translations to other languages are in progress, and new ones can be added.
 
 Translation don't require deep knowledge of programming, in fact you don't even have to touch the codebase!
 It's all done online in [POEditor: click here to join and start now](https://poeditor.com/join/project?hash=Nn5IIJ1JV1)!
-Then [join the `#translation` channel on Slack](https://join.slack.com/t/futurecoder/shared_invite/zt-tp8cmwra-CbdEeX9u3k1VyoMLDupAeQ)
+Then [join the `#translation` channel on Discord](https://discord.gg/KwWvQCPBjW)
 to discuss translation in general or even join/start a language-specific channel.
 
 ## Markdown
